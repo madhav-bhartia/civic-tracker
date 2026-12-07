@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in or register for a CivicTracker citizen account to report and track infrastructure issues.">
+  <title>CivicTracker - Authorisation</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+  <div class="header">
+    <div class="container">
+      <a href="index.html" class="back-link">&lt; Home</a>
+      <h1>CivicTracker</h1>
+      <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="card">
+
+      <div id="session-box" class="session-box hidden">
+        <span id="session-user-info"></span>
+        <button type="button" id="signout-btn" class="signout-btn">Sign Out</button>
+      </div>
+
+      <div class="tab-header">
+        <button type="button" class="tab-btn active" id="tab-login-btn">Sign In</button>
+        <button type="button" class="tab-btn" id="tab-signup-btn">Create Account</button>
+      </div>
+
+      <div id="status-message" class="status-message"></div>
+
+      <form id="login-form">
+        <label for="login-email">Email Address</label>
+        <input type="email" id="login-email" placeholder="name@example.com">
+        <div id="login-email-error" class="error-text"></div>
+
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" placeholder="Enter your password">
+        <div id="login-password-error" class="error-text"></div>
+
+        <button type="submit" class="submit-btn">Sign In</button>
+
+        <div class="helper-text">
+          Demo Account: <strong>demo@civic.org</strong> | Password: <strong>pass123</strong>
+        </div>
+      </form>
+
+      <form id="signup-form" class="hidden">
+        <label for="signup-name">Full Name</label>
+        <input type="text" id="signup-name" placeholder="Enter your full name">
+        <div id="signup-name-error" class="error-text"></div>
+
+        <label for="signup-email">Email Address</label>
+        <input type="email" id="signup-email" placeholder="name@example.com">
+        <div id="signup-email-error" class="error-text"></div>
+
+        <label for="signup-role">Role</label>
+        <select id="signup-role">
+          <option value="Citizen">Citizen</option>
+          <option value="Ward Officer">Ward Officer / Municipal Staff</option>
+        </select>
+
+        <label for="signup-pincode">Ward PIN Code</label>
+        <input type="text" id="signup-pincode" placeholder="e.g. 122001" maxlength="6">
+        <div id="signup-pincode-error" class="error-text"></div>
+
+        <label for="signup-password">Password</label>
+        <input type="password" id="signup-password" placeholder="Create a password">
+        <div id="signup-password-error" class="error-text"></div>
+
+        <label for="signup-confirm">Confirm Password</label>
+        <input type="password" id="signup-confirm" placeholder="Re-enter your password">
+        <div id="signup-confirm-error" class="error-text"></div>
+
+        <button type="submit" class="submit-btn">Create Account</button>
+      </form>
+
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>

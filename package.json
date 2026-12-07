@@ -1,0 +1,13 @@
+{
+  "name": "civictracker",
+  "version": "1.0.0",
+  "description": "CivicTracker full-stack civic issue reporting application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}

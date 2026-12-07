@@ -1,0 +1,214 @@
+* {
+  box-sizing: border-box;
+}
+
+:focus-visible {
+  outline: 2px solid #1976b8;
+  outline-offset: 2px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  max-width: 600px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.header {
+  background-color: #ffffff;
+  padding: 15px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.header h1 {
+  display: inline-block;
+  margin: 0 0 0 20px;
+  color: #333;
+  font-size: 24px;
+}
+
+.back-link {
+  float: left;
+  text-decoration: none;
+  color: #333333;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.nav {
+  float: right;
+}
+
+.nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #1976d2;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 30px;
+  margin-top: 30px;
+  margin-bottom: 50px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.tab-header {
+  display: flex;
+  border-bottom: 2px solid #e0e0e0;
+  margin-bottom: 25px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 12px;
+  min-height: 44px;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  font-size: 16px;
+  font-weight: bold;
+  color: #777;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  color: #1976d2;
+  border-bottom-color: #1976d2;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+input.input-error {
+  border-color: #d32f2f;
+  background-color: #fff8f8;
+}
+
+.error-text {
+  color: #d32f2f;
+  font-size: 12px;
+  margin-top: 4px;
+  min-height: 16px;
+}
+
+.submit-btn {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 25px;
+  padding: 12px;
+  background-color: #1976d2;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #1565c0;
+}
+
+.helper-text {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-left: 4px solid #1976d2;
+  font-size: 13px;
+  color: #555;
+  border-radius: 4px;
+}
+
+.status-message {
+  display: none;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.status-success {
+  display: block;
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #c8e6c9;
+}
+
+.status-error {
+  display: block;
+  background-color: #ffebee;
+  color: #d32f2f;
+  border: 1px solid #ffcdd2;
+}
+
+.session-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 14px;
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-left: 4px solid #1976b8;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.signout-btn {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px 16px;
+  background-color: #ffffff;
+  color: #d32f2f;
+  border: 1px solid #d32f2f;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.signout-btn:hover {
+  background-color: #ffebee;
+}
+
+.hidden {
+  display: none;
+}
