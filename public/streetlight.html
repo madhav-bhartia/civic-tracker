@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Report road hazards and broken streetlights on CivicTracker.">
+  <title>Report a Broken Streetlight - CivicTracker</title>
+  <link rel="stylesheet" href="streetlight.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo">CivicTracker</a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="submitted.html">Reports Ledger</a>
+        <a href="about.html">About Us</a>
+        <a href="auth.html" id="account-link">Sign In</a>
+      </nav>
+    </div>
+  </header>
+  <div class="header-bar">
+    <a href="category.html" class="back-link">&lt; Back</a>
+    <h1 class="page-title">Report a Broken Streetlight</h1>
+  </div>
+  <div class="container">
+    <div class="card">
+      <form id="report-form" novalidate>
+        <div class="form-group">
+          <button type="button" id="locate-btn" class="secondary-btn">📍 Locate Me</button>
+          <p id="locate-status" class="hint" role="status"></p>
+        </div>
+        <div class="form-group">
+          <label for="road-name">Road / Street Name *</label>
+          <input type="text" id="road-name" name="road-name" placeholder="e.g. MG Road or Main St" required>
+          <span class="error-msg" id="road-name-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="sector">Sector / Area *</label>
+          <input type="text" id="sector" name="sector" placeholder="e.g. Sector 14" required>
+          <span class="error-msg" id="sector-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="city">City *</label>
+          <input type="text" id="city" name="city" placeholder="e.g. Gurugram" required>
+          <span class="error-msg" id="city-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="state">State</label>
+          <input type="text" id="state" name="state" placeholder="e.g. Haryana" value="Haryana">
+          <span class="error-msg" id="state-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="pin-code">Pin Code *</label>
+          <input type="text" id="pin-code" name="pin-code" placeholder="6-digit PIN (e.g., 122001)" inputmode="numeric" maxlength="6" required>
+          <span class="error-msg" id="pin-code-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="pole-id">Pole ID / Landmark *</label>
+          <input type="text" id="pole-id" name="pole-id" placeholder="e.g. Pole #SL-104 or Opp. Gate 3" required>
+          <span class="error-msg" id="pole-id-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="issue-type">Streetlight Problem Type</label>
+          <select id="issue-type" name="issue-type">
+            <option value="Completely Dark / Not Working" selected>Completely Dark / Not Working</option>
+            <option value="Flickering / Intermittent Light">Flickering / Intermittent Light</option>
+            <option value="On During Daytime (Day-Burning)">On During Daytime (Day-Burning / Energy Waste)</option>
+            <option value="Damaged / Leaning Light Pole">Damaged / Leaning Light Pole</option>
+            <option value="Exposed Wiring / Sparking Hazard">Exposed Wiring / Sparking Hazard</option>
+            <option value="Broken Glass / Fixture Falling">Broken Glass / Fixture Falling</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="pole-position">Pole Position / Side</label>
+          <select id="pole-position" name="pole-position">
+            <option value="Left Sidewalk">Left Sidewalk</option>
+            <option value="Right Sidewalk" selected>Right Sidewalk</option>
+            <option value="Road Divider / Median">Road Divider / Median</option>
+            <option value="Intersection / Corner">Intersection / Corner</option>
+            <option value="Park Perimeter / Walkway">Park Perimeter / Walkway</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="severity">Severity Rating</label>
+          <input type="range" id="severity" name="severity" min="1" max="10" value="5">
+          <p id="severity-label" class="severity-label sev-moderate">Severity: 5/10 (Moderate)</p>
+        </div>
+        <div class="form-group">
+          <label for="photos">Upload Photo</label>
+          <input type="file" id="photos" name="photos" accept="image/*">
+          <div id="photo-preview" class="photo-preview"></div>
+        </div>
+        <button type="submit" id="submit-btn" class="submit-btn">Submit Report</button>
+      </form>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="streetlight.js"></script>
+</body>
+</html>
