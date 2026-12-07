@@ -68,13 +68,3 @@ civic-tracker/
 ## API Reference
 
 See [API_DOCS.md](./API_DOCS.md) for request payloads, response formats, and status codes for all endpoints.
-
-## Team Members (Group 5)
-
-| Member | Role & Module Ownership |
-| :--- | :--- |
-| **Madhav Bhartia** *(Team Lead)* | Express server setup, MongoDB connection, auth system & local JSON API (`server.js`, `models/User.js`, `routes/auth.js`, `users.json`, `public/auth.*`, `public/about.*`) |
-| **Udit Kumar** | Report schema & Live Civic Ledger CRUD (`models/Report.js`, `routes/submitted.js`, `public/submitted.*`) |
-| **Tanmay Mudgal** | Report submission API & road hazard form (`routes/form.js`, `public/form.*`) |
-| **Aditya Singh** | Issue category selection & broken streetlight form (`public/category.*`, `public/streetlight.*`) |
-| **Ketan Agrawal** | Home dashboard API, live counters & recent reports feed (`routes/index.js`, `public/index.*`) |
