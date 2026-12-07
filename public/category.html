@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Select an issue category and priority level to report civic road hazards and streetlights on CivicTracker.">
+    <title>Select Issue Category - CivicTracker</title>
+    <link rel="stylesheet" href="category.css">
+    <script src="category.js" defer></script>
+</head>
+<body>
+    
+    <header class="header">
+        <div class="container">
+            <h1>CivicTracker</h1>
+            <nav class="nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="submitted.html">Ledger</a>
+                <a href="auth.html" id="account-link">Sign In</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <a href="index.html" class="back-link">&larr; Back to Home</a>
+
+        <section class="page-intro">
+            <h2>What do you want to report?</h2>
+            <p class="subtitle">Select a category, choose its priority, then proceed to the form.</p>
+        </section>
+
+        <div class="search-container">
+            <label for="category-search">Search issue types</label>
+            <input
+                type="search"
+                id="category-search"
+                placeholder="Search issue types..."
+                autocomplete="off"
+            >
+        </div>
+
+        <section class="category-grid" aria-label="Issue categories">
+            <a class="card" href="form.html" data-type="pothole"
+               data-category="Pothole &amp; Road Damage">
+                <span class="icon pothole-icon" aria-hidden="true">⚠</span>
+                <span class="card-text">
+                    <span class="card-title">Pothole &amp; Road Damage</span>
+                    <span class="card-description">Craters, cracks &amp; surface defects</span>
+                </span>
+                <span class="arrow" aria-hidden="true">&rsaquo;</span>
+            </a>
+
+            <a class="card" href="streetlight.html" data-type="streetlight"
+               data-category="Broken Streetlight">
+                <span class="icon light-icon" aria-hidden="true">💡</span>
+                <span class="card-text">
+                    <span class="card-title">Broken Streetlight</span>
+                    <span class="card-description">Flashing, dead, or damaged light poles</span>
+                </span>
+                <span class="arrow" aria-hidden="true">&rsaquo;</span>
+            </a>
+        </section>
+
+        <p id="no-results" class="no-results" hidden>
+            No categories found. Try a different search.
+        </p>
+
+        <section class="requirements" id="requirements" aria-live="polite" hidden>
+            <h3 id="requirements-title">Required Information</h3>
+            <p>Keep these details ready for your report:</p>
+            <ul id="requirements-list"></ul>
+
+            <fieldset class="priority-section">
+                <legend>Urgency Level</legend>
+                <div class="priority-options">
+                    <input type="radio" id="standard" name="priority" value="Standard" checked>
+                    <label for="standard">Standard</label>
+
+                    <input type="radio" id="high" name="priority" value="High">
+                    <label for="high">High Priority</label>
+
+                    <input type="radio" id="emergency" name="priority" value="Emergency">
+                    <label for="emergency">Emergency</label>
+                </div>
+            </fieldset>
+
+            <p class="priority-summary">Selected urgency:
+                <span id="priority-badge" class="priority-badge priority-standard">Standard</span>
+            </p>
+
+            <a href="form.html" class="continue-link" id="continue-link">Proceed to Form</a>
+        </section>
+    </main>
+</body>
+</html>
