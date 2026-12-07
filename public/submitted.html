@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View and track community reported issues and infrastructure repairs on CivicTracker.">
+    <title>CivicTracker - Submitted Reports</title>
+    <link rel="stylesheet" href="submitted.css">
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <a href="index.html" class="back-link">&lt; Back</a>
+            <h1>CivicTracker</h1>
+            <div class="nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="auth.html" id="account-link">Sign In</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container main-content">
+        <div class="top-actions">
+            <a href="category.html" class="report-another-btn">⊕ Report Another Issue</a>
+        </div>
+
+        <input type="text" id="searchInput" class="search-input" placeholder="Search by road name or status...">
+
+        <div class="tabs" id="statusTabs">
+            <button class="tab active" data-status="All">All</button>
+            <button class="tab" data-status="Reported">Reported</button>
+            <button class="tab" data-status="In Progress">In Progress</button>
+            <button class="tab" data-status="Resolved">Resolved</button>
+        </div>
+
+        <div class="stats">
+            <div class="box reported-box"><b id="countReported">0</b><br>REPORTED</div>
+            <div class="box progress-box"><b id="countProgress">0</b><br>IN PROGRESS</div>
+            <div class="box resolved-box"><b id="countResolved">0</b><br>RESOLVED</div>
+        </div>
+
+        <div id="reportsContainer"></div>
+    </div>
+
+    <script src="submitted.js"></script>
+</body>
+</html>

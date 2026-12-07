@@ -1,0 +1,273 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    color: #333333;
+}
+
+:focus-visible {
+    outline: 2px solid #1976b8;
+    outline-offset: 2px;
+}
+
+.container {
+    max-width: 1360px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.main-content.container {
+    max-width: 650px;
+}
+
+.header {
+    background: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 15px 0;
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #1976b8;
+    font-weight: bold;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.nav {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #1976b8;
+    font-weight: bold;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+}
+
+.nav a:hover {
+    color: #1565c0;
+}
+
+.main-content {
+    padding: 20px 0;
+}
+
+.top-actions {
+    margin-bottom: 15px;
+}
+
+.report-another-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background: #1976b8;
+    color: #ffffff;
+    padding: 0 16px;
+    min-height: 44px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+.report-another-btn:hover {
+    background: #1565c0;
+}
+
+.search-input {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.tab {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 8px 16px;
+    min-height: 44px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333333;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tab.active {
+    background: #1976b8;
+    color: #ffffff;
+    border-color: #1976b8;
+}
+
+.stats {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.box {
+    flex: 1;
+    text-align: center;
+    padding: 15px 10px;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.box b {
+    font-size: 22px;
+}
+
+.reported-box {
+    border-color: #ffcdd2;
+    color: #d32f2f;
+    background: #ffebee;
+}
+
+.progress-box {
+    border-color: #ffe082;
+    color: #7a4f01;
+    background: #fffdf5;
+}
+
+.resolved-box {
+    border-color: #c8e6c9;
+    color: #2e7d32;
+    background: #f5fff5;
+}
+
+.report-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.report-card h4 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+}
+
+.report-card p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #555555;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.badge.reported {
+    border: 1px solid #ffcdd2;
+    color: #d32f2f;
+    background: #ffebee;
+}
+
+.badge.progress {
+    border: 1px solid #ffe082;
+    color: #7a4f01;
+    background: #fffdf5;
+}
+
+.badge.resolved {
+    border: 1px solid #c8e6c9;
+    color: #2e7d32;
+    background: #f5fff5;
+}
+
+.card-actions {
+    margin-top: 15px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.advance-btn {
+    background: #1976b8;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    min-height: 44px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.advance-btn:hover {
+    background: #1565c0;
+}
+
+.delete-btn {
+    background: #ffffff;
+    color: #d32f2f;
+    border: 1px solid #d32f2f;
+    padding: 8px 16px;
+    min-height: 44px;
+    min-width: 44px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.delete-btn:hover {
+    background: #ffebee;
+}
+
+.empty-state {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+    color: #555555;
+    font-size: 15px;
+}
